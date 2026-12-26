@@ -87,9 +87,9 @@ EclipseX is free to use, but it is not open source: please don't copy, modify or
 <sub>EclipseX is not affiliated with Roblox, Fishstrap or Bloxstrap.</sub>
 
 [badge-platform]:  https://img.shields.io/badge/platform-Windows_10%2B-8b7cf6?style=flat-square
-[badge-release]:   https://img.shields.io/github/v/release/ChainedDevRBX/EclipseX?style=flat-square&color=6d5ce0
-[badge-downloads]: https://img.shields.io/github/downloads/ChainedDevRBX/EclipseX/total?style=flat-square&color=5a4bc4
-[badge-stars]:     https://img.shields.io/github/stars/ChainedDevRBX/EclipseX?style=flat-square&color=c9c9d6
+[badge-release]:   https://img.shields.io/github/v/release/ChainedDevRBX/EclipseX?style=flat-square&color=6d5ce0&cacheSeconds=3600
+[badge-downloads]: https://img.shields.io/github/downloads/ChainedDevRBX/EclipseX/total?style=flat-square&color=5a4bc4&cacheSeconds=3600
+[badge-stars]:     https://img.shields.io/github/stars/ChainedDevRBX/EclipseX?style=flat-square&color=c9c9d6&cacheSeconds=3600
 [badge-discord]:   https://img.shields.io/badge/discord-join-5865f2?style=flat-square&logo=discord&logoColor=white
 
 [download]:    https://github.com/ChainedDevRBX/EclipseX/releases/latest/download/EclipseX.exe
