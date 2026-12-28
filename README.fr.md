@@ -23,10 +23,15 @@ bibliothèque de jeux, des filtres de couleurs et beaucoup de réglages. Il est 
 - **Mes jeux** : épingle tes favoris, lance-les en un clic et vois combien de temps tu y joues.
   Tout reste sur ton PC.
 - **Profils par jeu** : donne à un jeu son filtre de couleurs, sa limite de FPS et ses mods. Tout s'applique tout seul.
-- **Filtres visuels** : couleurs vives, cinéma, chaud, froid, nuit, noir et blanc, ou le tien, à partager avec
+- **Filtres visuels** : couleurs vives, néon, Evade, cinéma, chaud, froid, nuit, noir et blanc, ou le tien, à partager avec
   un petit code. Windows recolore l'écran quand Roblox est au premier plan, le jeu n'est pas modifié.
 - **Mode performance** : donne la priorité à Roblox sur tes autres applis, et peut proposer de fermer les plus lourdes.
 - **Rappel de pause** : un petit message après le temps de jeu que tu choisis.
+- **Visual Engine** : lit ton matériel, propose des réglages graphiques adaptés et explique pourquoi. Trois modes, des
+  préréglages, tes propres profils à partager, des graphiques en direct et une sauvegarde avant chaque changement.
+- **Compteur de FPS** : tes vrais FPS par-dessus n'importe quel jeu Roblox, dans le coin de ton choix.
+- **Rejoindre** : après une coupure ou un plantage, un clic te ramène sur le même serveur.
+- **Mises à jour des favoris** : un petit message quand un de tes jeux favoris a été mis à jour.
 - **Bouton Réparer** : réinstalle Roblox proprement en gardant tes réglages, tes mods et tes jeux.
 - **Mises à jour toutes seules** : à chaque ouverture, EclipseX cherche une nouvelle version, la contrôle
   et l'installe. Rien à réinstaller, et tes réglages sont gardés. Une fenêtre montre ensuite les nouveautés.
@@ -35,7 +40,7 @@ bibliothèque de jeux, des filtres de couleurs et beaucoup de réglages. Il est 
 
 ## Installer
 
-1. [Télécharge `EclipseX.exe`](https://github.com/ChainedDevRBX/EclipseX/releases/latest/download/EclipseX.exe). Toutes les versions sont sur la [page des versions](https://github.com/ChainedDevRBX/EclipseX/releases).
+1. [Télécharge `EclipseX.exe`](https://github.com/ChainedDevRBX/EclipseX/releases/latest/download/EclipseX.exe). La version actuelle est sur la [page des versions](https://github.com/ChainedDevRBX/EclipseX/releases/latest).
 2. Ouvre-le et suis les étapes. Windows peut afficher un avertissement, car l'appli n'est pas signée.
 3. Joue. EclipseX s'occupe ensuite des mises à jour.
 

@@ -28,10 +28,15 @@ adds a game library, color filters and plenty of settings on top. It is built on
 - **My games**: pin your favorites, launch them in one click and see how long you play them.
   Everything stays on your computer.
 - **Game profiles**: give a game its own color filter, FPS limit and mods. They apply on their own.
-- **Color filters**: vivid, cinema, warm, cool, night, black and white, or your own that you share with a
+- **Color filters**: vivid, neon, Evade, cinema, warm, cool, night, black and white, or your own that you share with a
   short code. Windows recolors the screen while Roblox is in front, the game is not modified.
 - **Performance mode**: gives Roblox priority over your other apps, and can offer to close the heavy ones.
 - **Break reminder**: a small message after the play time you choose.
+- **Visual Engine**: reads your hardware, suggests graphics settings that suit it and says why. Three modes, presets,
+  your own profiles to share, live usage charts, and a backup before each change.
+- **FPS counter**: your real FPS over any Roblox game, in the corner you choose.
+- **Rejoin**: after losing the connection or a crash, one click brings you back to the same server.
+- **Favorite updates**: a small message when one of your favorite games has been updated.
 - **Repair button**: reinstalls Roblox cleanly and keeps your settings, mods and games.
 - **Updates on their own**: every time EclipseX opens, it checks for a new version, verifies it
   and installs it. No reinstalling, and your settings are kept. Then a window shows what's new.
@@ -57,7 +62,7 @@ adds a game library, color filters and plenty of settings on top. It is built on
 
 ## Install
 
-1. [Download `EclipseX.exe`][download]. Every version is on the [releases page][repo-latest].
+1. [Download `EclipseX.exe`][download]. The current version is on the [releases page][repo-latest].
 2. Open it and follow the steps. Windows may show a warning, because the app is not signed.
 3. Play. EclipseX takes care of the updates from there.
 
