@@ -30,6 +30,9 @@ adds a game library, color filters and plenty of settings on top. It is built on
 - **Game profiles**: give a game its own color filter, FPS limit and mods. They apply on their own.
 - **Color filters**: vivid, neon, Evade, cinema, warm, cool, night, black and white, or your own that you share with a
   short code. Windows recolors the screen while Roblox is in front, the game is not modified.
+- **Shaders**: glow, reflections, blur and colors drawn over Roblox, made for Evade's maps. Six looks, F8 to turn them
+  off, and they get lighter by themselves under 120 FPS. Nothing is added to the game. To get them, add
+  `FFlagEclipseShaders` with the value `True` in the FastFlag editor, then open Visual Engine.
 - **Performance mode**: gives Roblox priority over your other apps, and can offer to close the heavy ones.
 - **Break reminder**: a small message after the play time you choose.
 - **Visual Engine**: reads your hardware, suggests graphics settings that suit it and says why. Three modes, presets,
@@ -64,6 +67,7 @@ adds a game library, color filters and plenty of settings on top. It is built on
 
 1. [Download `EclipseX.exe`][download]. The current version is on the [releases page][repo-latest].
 2. Open it and follow the steps. Windows may show a warning, because the app is not signed.
+   Smart App Control in Windows 11 may also block it.
 3. Play. EclipseX takes care of the updates from there.
 
 ## Is it safe?
