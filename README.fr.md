@@ -25,8 +25,8 @@ bibliothèque de jeux, des filtres de couleurs et beaucoup de réglages. Il est 
 - **Profils par jeu** : donne à un jeu son filtre de couleurs, sa limite de FPS et ses mods. Tout s'applique tout seul.
 - **Filtres visuels** : couleurs vives, néon, Evade, cinéma, chaud, froid, nuit, noir et blanc, ou le tien, à partager avec
   un petit code. Windows recolore l'écran quand Roblox est au premier plan, le jeu n'est pas modifié.
-- **Shaders** : lueur, reflets, flou et couleurs dessinés par-dessus Roblox, pensés pour les maps d'Evade. Six ambiances,
-  F8 pour les couper, et ils s'allègent tout seuls sous 120 FPS. Rien n'est ajouté au jeu. Pour les avoir, ajoute
+- **Shaders** : lueur, reflets, flou et couleurs dessinés par-dessus Roblox, pensés pour les maps d'Evade. Le sol
+  devient un miroir, huit ambiances, 19 réglages et un aperçu avant/après dans l'appli. F8 pour les couper, et ils s'allègent tout seuls sous 120 FPS. Rien n'est ajouté au jeu. Pour les avoir, ajoute
   `FFlagEclipseShaders` avec la valeur `True` dans l'éditeur de FastFlags, puis ouvre Visual Engine.
 - **Mode performance** : donne la priorité à Roblox sur tes autres applis, et peut proposer de fermer les plus lourdes.
 - **Rappel de pause** : un petit message après le temps de jeu que tu choisis.
@@ -34,6 +34,8 @@ bibliothèque de jeux, des filtres de couleurs et beaucoup de réglages. Il est 
   préréglages, tes propres profils à partager, des graphiques en direct et une sauvegarde avant chaque changement.
 - **Compteur de FPS** : tes vrais FPS par-dessus n'importe quel jeu Roblox, dans le coin de ton choix.
 - **Rejoindre** : après une coupure ou un plantage, un clic te ramène sur le même serveur.
+- **Joueurs de ta langue** : laisse Roblox chercher en priorité des joueurs réglés sur la même langue que ton compte,
+  dans toutes ses langues, ou choisis plutôt le serveur le plus proche.
 - **Mises à jour des favoris** : un petit message quand un de tes jeux favoris a été mis à jour.
 - **Bouton Réparer** : réinstalle Roblox proprement en gardant tes réglages, tes mods et tes jeux.
 - **Mises à jour toutes seules** : à chaque ouverture, EclipseX cherche une nouvelle version, la contrôle
