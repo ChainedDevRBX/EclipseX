@@ -30,9 +30,10 @@ adds a game library, color filters and plenty of settings on top. It is built on
 - **Game profiles**: give a game its own color filter, FPS limit and mods. They apply on their own.
 - **Color filters**: vivid, neon, Evade, cinema, warm, cool, night, black and white, or your own that you share with a
   short code. Windows recolors the screen while Roblox is in front, the game is not modified.
-- **Shaders**: glow, reflections, blur and colors drawn over Roblox, made for Evade's maps. The ground
-  becomes a mirror, with eight looks, 19 options and a before/after preview in the app. F8 to turn them off, and they get lighter by themselves under 120 FPS. Nothing is added to the game. To get them, add
-  `FFlagEclipseShaders` with the value `True` in the FastFlag editor, then open Visual Engine.
+- **Eclipse Graphics Engine**: cinematic looks drawn over Roblox, with a profile for Evade (wet streets, warm lamps),
+  one for THE BLEAK (cold and dark corridors) and one for the other games. EclipseX recognizes the game and loads its
+  profile. Twelve looks, 27 options, three quality modes and a before/after preview, in Visual Engine > Graphics Engine.
+  F8 turns it off. Nothing is added to the game: reflections, wet ground, haze and ambient occlusion are estimated from the picture.
 - **Performance mode**: gives Roblox priority over your other apps, and can offer to close the heavy ones.
 - **Break reminder**: a small message after the play time you choose.
 - **Visual Engine**: reads your hardware, suggests graphics settings that suit it and says why. Three modes, presets,
@@ -76,6 +77,7 @@ adds a game library, color filters and plenty of settings on top. It is built on
 
 - `EclipseX.exe` is built by GitHub's servers, not on someone's computer. Its SHA-256 hash is shown next to each download.
 - An update is only installed if its SHA-256 hash matches the one published by GitHub.
+- EclipseX never reads your Roblox password or cookie.
 - EclipseX is not a cheat and gives no advantage in game. It is still a third-party app, so nobody can
   promise how Roblox will treat it.
 - Found a security problem? See [SECURITY.md](SECURITY.md).

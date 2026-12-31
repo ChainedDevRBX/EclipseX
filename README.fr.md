@@ -25,9 +25,10 @@ bibliothèque de jeux, des filtres de couleurs et beaucoup de réglages. Il est 
 - **Profils par jeu** : donne à un jeu son filtre de couleurs, sa limite de FPS et ses mods. Tout s'applique tout seul.
 - **Filtres visuels** : couleurs vives, néon, Evade, cinéma, chaud, froid, nuit, noir et blanc, ou le tien, à partager avec
   un petit code. Windows recolore l'écran quand Roblox est au premier plan, le jeu n'est pas modifié.
-- **Shaders** : lueur, reflets, flou et couleurs dessinés par-dessus Roblox, pensés pour les maps d'Evade. Le sol
-  devient un miroir, huit ambiances, 19 réglages et un aperçu avant/après dans l'appli. F8 pour les couper, et ils s'allègent tout seuls sous 120 FPS. Rien n'est ajouté au jeu. Pour les avoir, ajoute
-  `FFlagEclipseShaders` avec la valeur `True` dans l'éditeur de FastFlags, puis ouvre Visual Engine.
+- **Eclipse Graphics Engine** : des ambiances de cinéma dessinées par-dessus Roblox, avec un profil pour Evade (rues
+  mouillées, lampes chaudes), un pour THE BLEAK (couloirs froids et sombres) et un pour les autres jeux. EclipseX
+  reconnaît le jeu et charge son profil. Douze ambiances, 27 réglages, trois modes de qualité et un aperçu avant/après,
+  dans Visual Engine > Moteur graphique. F8 pour couper. Rien n'est ajouté au jeu : les reflets, le sol mouillé, la brume et l'occlusion ambiante sont estimés d'après l'image.
 - **Mode performance** : donne la priorité à Roblox sur tes autres applis, et peut proposer de fermer les plus lourdes.
 - **Rappel de pause** : un petit message après le temps de jeu que tu choisis.
 - **Visual Engine** : lit ton matériel, propose des réglages graphiques adaptés et explique pourquoi. Trois modes, des
